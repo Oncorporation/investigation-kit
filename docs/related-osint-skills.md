@@ -1,36 +1,26 @@
 # Related OSINT skill packs
 
-Checked on Jan 1, 2027. These external packs are **linked only**. Their code is not vendored in this repository. Licenses and contents can change; re-check before relying on them.
+Checked on Jan 1, 2027. Two packs are **vendored** into this repository, unchanged, under [`skills/osint-external/`](../skills/osint-external/); see [ATTRIBUTION.md](../ATTRIBUTION.md). The others are linked only.
 
-This kit is for journalistic, read-only investigation of public documents. Useful additions are skills that verify media, preserve evidence and attribute claims. Skills that locate private people, probe infrastructure or support offensive testing are out of scope.
+This kit is for journalistic, read-only investigation of public documents. The six core skills are the primary method.
 
-## Good fits
+## Vendored
 
-### Ghongha007/osint-skills (best fit)
-- URL: https://github.com/Ghongha007/osint-skills
-- License: MIT
-- Description: "Agent skills for verification: geolocation, chronolocation, image checks, evidence archiving, claim attribution."
-- Skills: `verify-image`, `geolocate`, `chronolocate`, `archive-evidence`, `attribute-claims`, `map-a-network`.
-- Use with: [`osint-source-trace`](../skills/osint-source-trace/SKILL.md), for checking photos and videos cited in claims and preserving evidence.
+| Pack | License | Commit | Location |
+|---|---|---|---|
+| [Ghongha007/osint-skills](https://github.com/Ghongha007/osint-skills) | MIT | `3f6a1a4f14baeb14765b1a2a786db6a1fc2d722b` | [`skills/osint-external/ghongha/`](../skills/osint-external/ghongha/) |
+| [useosint/osint-skills](https://github.com/useosint/osint-skills) (now UseOSINT/Skills) | MIT | `06243a5620b0c9c97502edd4ee9e31995a3bdccd` | [`skills/osint-external/useosint/`](../skills/osint-external/useosint/) |
 
-### useosint/osint-skills
-- URL: https://github.com/useosint/osint-skills (redirects to https://github.com/UseOSINT/Skills)
-- License: MIT
-- Description: 28 OSINT agent skills, "Ethical, sourced, passive-first."
-- Relevant: `is-this-photo-real`, `find-the-original-image`, `where-was-this-taken`, `geolocate-from-pixels`, `read-deleted-pages`, `who-really-owns-it`, `x-ray-a-company`, `write-the-intel-brief`.
-- Out of scope for this kit: skills aimed at locating or profiling people (`find-anyone`, `hunt-a-handle`, `whose-number-is-this`, `dig-through-data-brokers`, `pattern-of-life-from-socials`) and infrastructure recon (`find-hidden-subdomains`, `find-exposed-servers`, `secrets-in-git-history`).
+Ghongha007/osint-skills is the best fit: `verify-image`, `geolocate`, `chronolocate`, `archive-evidence`, `attribute-claims`, and `map-a-network` (use the last only for public channels, public posts or data shared with consent, as the skill itself says).
 
-### danielmiessler/Personal_AI_Infrastructure (OSINT / Research)
-- URL: https://github.com/danielmiessler/Personal_AI_Infrastructure (redirects to https://github.com/danielmiessler/LifeOS)
-- License: MIT
-- Relevant: the Research skill's `Rules.md` (ethical framework: stops for private individuals, no work-arounds of refusals, no breached or leaked personal data) and `Sources.md` (source catalog), plus `Tools/OsintLookup.ts` for keyless public-records lookups (sanctions, SEC, courts, nonprofits, federal contracts, web-archive history, FARA).
+useosint skills most relevant to this kit: `is-this-photo-real`, `find-the-original-image`, `where-was-this-taken`, `geolocate-from-pixels`, `read-deleted-pages`, `secrets-in-file-metadata`, `who-really-owns-it`, `x-ray-a-company`, `who-owns-this-domain`, `follow-the-crypto`, `google-like-a-spy`, `graph-the-network`, `investigate-anything`, `write-the-intel-brief`.
 
-### frangelbarrera/osint-agent-skills
-- URL: https://github.com/frangelbarrera/osint-agent-skills
-- License: MIT
-- Description: OSINT knowledge base and MCP server for AI agents, with playbooks, ethics notes and case studies.
-- Relevant: `knowledge/`, `ethics/` (including anti-hallucination and privacy guidelines), `case-studies/`.
-- Caveat: includes recon and threat-intel playbooks for domains, emails and usernames.
+Dual-use or people- and infrastructure-focused useosint skills, kept but limited by the guardrail in the [README](../README.md#third-party-osint-skills-vendored): `dig-through-data-brokers`, `find-anyone`, `hunt-a-handle`, `whose-number-is-this`, `what-an-email-reveals`, `pattern-of-life-from-socials`, `investigate-without-getting-made`, `find-exposed-servers`, `find-hidden-subdomains`, `recon-a-domain-passively`, `secrets-in-git-history`, `find-leaks-in-the-wild`, `what-leaked-about-you`, `track-planes-and-ships`. None of them requires unauthorized access as written; several carry their own legal notes against it.
+
+## Linked only
+
+- [danielmiessler/Personal_AI_Infrastructure](https://github.com/danielmiessler/Personal_AI_Infrastructure) (now [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS)), MIT. Research skill with an ethical rule set (`Rules.md`) and a source catalog (`Sources.md`), plus keyless public-records lookups (`Tools/OsintLookup.ts`: SEC, courts, nonprofits, contracts, FARA, web archive).
+- [frangelbarrera/osint-agent-skills](https://github.com/frangelbarrera/osint-agent-skills), MIT. OSINT knowledge base, playbooks, ethics notes and case studies. Includes recon and threat-intel playbooks for domains, emails and usernames.
 
 ## Out of scope
 

@@ -71,10 +71,11 @@ README.md            this playbook
 AGENTS.md            short agent profile to paste into a new bot
 CONTRIBUTING.md      how to add skills and the evidence standards
 LICENSE              MIT
-skills/              six reusable investigation skills
+skills/              six reusable investigation skills, plus vendored third-party OSINT skills
 templates/           blank ledgers and tables
 examples/            worked briefs from the ivermectin investigation
 docs/                notes on related external OSINT skill packs
+ATTRIBUTION.md       third-party skills: upstream URLs, commits, licenses
 ```
 
 ### Skills
@@ -109,20 +110,21 @@ The [`examples/`](examples/) folder holds the worked product of this method appl
 
 [Oncorporation/InvestigatoryScripts](https://github.com/Oncorporation/InvestigatoryScripts) holds Python scripts for investigating data on the internet, including collecting and clipping YouTube video data.
 
-## Related OSINT skill packs
+## Third-party OSINT skills (vendored)
 
-Other public skill packs can complement this kit for journalistic, read-only investigation, such as checking images, dating and placing media, archiving evidence and attributing claims. They are **linked, not included**: none of their code is copied into this repo. Check each pack's license and contents yourself before using it.
+The six core skills in [`skills/`](skills/) remain the primary method of this kit. Two third-party MIT skill packs are also included, unchanged, for journalistic verification and passive OSINT. See [ATTRIBUTION.md](ATTRIBUTION.md) for upstream URLs, commit SHAs and license texts.
 
-| Pack | License | Why it fits | Caveats |
-|---|---|---|---|
-| [Ghongha007/osint-skills](https://github.com/Ghongha007/osint-skills) | MIT | Verification skills: `verify-image`, `geolocate`, `chronolocate`, `archive-evidence`, `attribute-claims`. Best fit for this kit. | Also includes `map-a-network`; use it only for public entities and records. |
-| [useosint/osint-skills](https://github.com/useosint/osint-skills) (now [UseOSINT/Skills](https://github.com/UseOSINT/Skills)) | MIT | About 28 passive-first skills, including image checks, finding original images, reading deleted pages and writing an intel brief. | Some skills target people (finding people, handles, phone numbers, data brokers, pattern of life) or infrastructure (subdomains, exposed servers, git secrets). Those are outside this kit's read-only journalism stance and its no-doxxing rule. |
-| [danielmiessler/Personal_AI_Infrastructure](https://github.com/danielmiessler/Personal_AI_Infrastructure) (now [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS)) | MIT | Research skill with an ethical rule set (`Rules.md`) and a source catalog (`Sources.md`), plus keyless public-records lookups (SEC, courts, nonprofits, contracts, FARA, web archive). | A general-purpose system; only its research rules and public-records sources are relevant here. |
-| [frangelbarrera/osint-agent-skills](https://github.com/frangelbarrera/osint-agent-skills) | MIT | OSINT knowledge base, playbooks, ethics notes and case studies. | Includes recon and threat-intel playbooks aimed at domains, emails and usernames; pick only what serves document-based reporting. |
+- [`skills/osint-external/ghongha/`](skills/osint-external/ghongha/): [Ghongha007/osint-skills](https://github.com/Ghongha007/osint-skills). Six verification skills: `verify-image`, `geolocate`, `chronolocate`, `archive-evidence`, `attribute-claims`, `map-a-network`.
+- [`skills/osint-external/useosint/`](skills/osint-external/useosint/): [useosint/osint-skills](https://github.com/useosint/osint-skills). 28 passive-first skills plus a router skill, with the upstream `ETHICS.md`.
 
-**Out of scope:** [elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) and most penetration-testing reconnaissance skills are built for red-team and bug-bounty work. They do not fit this kit's read-only journalism stance and are not recommended here.
+**Guardrail for third-party skills:** use them read-only, on public information, for journalism and research.
 
-See [docs/related-osint-skills.md](docs/related-osint-skills.md) for details.
+- Some vendored skills are dual-use or aimed at people or infrastructure: for example `dig-through-data-brokers`, `find-anyone`, `hunt-a-handle`, `whose-number-is-this`, `pattern-of-life-from-socials`, `find-exposed-servers`, `find-hidden-subdomains`, `recon-a-domain-passively`, `secrets-in-git-history` and `find-leaks-in-the-wild`. In this kit they are limited to public figures and organizations acting in a public role, and to passive lookups.
+- No logging in under false pretenses, no probing or downloading from systems you are not authorized to access, no use of leaked credentials, and no locating, profiling or exposing private individuals.
+- Never use breached, leaked or purchased personal data.
+- Where an upstream skill and this kit's rules differ, this kit's rules apply.
+
+Other packs are listed in [docs/related-osint-skills.md](docs/related-osint-skills.md). Red-team and penetration-testing reconnaissance packs, such as elementalsouls/Claude-OSINT, stay out of this kit.
 
 ## Medical safety
 

@@ -28,3 +28,7 @@ Every finding in an example, template output or skill should meet these standard
 ## Correcting an example
 
 If you find an error in `examples/`, open an issue or pull request with the primary source and archive link that shows the correction. Corrections are welcome; the examples are worked products of the method, not final answers.
+
+## Third-party skills
+
+Vendored third-party skills live under `skills/osint-external/` and are listed in `ATTRIBUTION.md`. Keep them unchanged where possible; if you update one, record the new upstream commit and license in `ATTRIBUTION.md`.
