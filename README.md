@@ -71,11 +71,11 @@ README.md            this playbook
 AGENTS.md            short agent profile to paste into a new bot
 CONTRIBUTING.md      how to add skills and the evidence standards
 LICENSE              MIT
-skills/              six reusable investigation skills, plus vendored third-party OSINT skills
+skills/              six reusable investigation skills, plus vendored third-party OSINT skills and Political-Agent-Skills
 templates/           blank ledgers and tables
 examples/            worked briefs from the ivermectin investigation
-docs/                notes on related external OSINT skill packs
-ATTRIBUTION.md       third-party skills: upstream URLs, commits, licenses
+docs/                notes on related external OSINT skill packs and the political skills
+ATTRIBUTION.md       vendored skills: upstream URLs, commits, licenses
 ```
 
 ### Skills
@@ -125,6 +125,23 @@ The six core skills in [`skills/`](skills/) remain the primary method of this ki
 - Where an upstream skill and this kit's rules differ, this kit's rules apply.
 
 Other packs are listed in [docs/related-osint-skills.md](docs/related-osint-skills.md). Red-team and penetration-testing reconnaissance packs, such as elementalsouls/Claude-OSINT, stay out of this kit.
+
+## Political-Agent-Skills (vendored)
+
+Charles Fettinger's own [Oncorporation/Political-Agent-Skills](https://github.com/Oncorporation/Political-Agent-Skills) (Apache-2.0) is copied unchanged into [`skills/political-agent-skills/`](skills/political-agent-skills/). That repository is the canonical source; if the copies here fall behind, use it.
+
+| Skill | Use it for in this kit |
+|---|---|
+| [chaos-seize](skills/political-agent-skills/chaos-seize/SKILL.md) | Recognizing disruption tactics: how an actor creates or exploits disorder, fear or confusion to shift power or shape a narrative |
+| [civilization-preserve](skills/political-agent-skills/civilization-preserve/SKILL.md) | Recognizing appeals to order, rule of law and institutional authority, and how they are used to defend or enforce a position |
+| [burke-conservative](skills/political-agent-skills/burke-conservative/SKILL.md) | Recognizing arguments from tradition, precedent and gradual change, and resistance to rapid reversal of established practice |
+| [counter-chaos](skills/political-agent-skills/counter-chaos/SKILL.md) | Recognizing responses framed as defending constitutional order against destabilization, including how dissent is characterized |
+
+**What they are for:** decoding political and communications tactics when evaluating announcements, advisories, press campaigns and messaging waves. They pair with [political-influence-map](skills/political-influence-map/SKILL.md): that skill documents who spent, funded, lobbied or pressured; these skills help analyze **what play is being run**, which strategy a message uses, who benefits from its timing and framing, and what the wording is doing.
+
+**Guardrail:** use them to analyze strategy, not to instruct anyone to seize power, destabilize institutions or break laws. A strategy reading is an interpretation. Label it as a reasonable inference unless documents show intent, and apply it to messaging from every side, including alternative-treatment promoters.
+
+See [docs/political-skills.md](docs/political-skills.md) and [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ## Medical safety
 
