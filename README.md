@@ -104,7 +104,7 @@ The [`examples/`](examples/) folder holds the worked product of this method appl
 - [foundational-brief.md](examples/foundational-brief.md): the starting brief, compiled from conversation and unverified when written.
 - [overdose-deaths-brief.md](examples/overdose-deaths-brief.md): a second brief on overdose and death reports, also unverified when written.
 - [verified-brief.md](examples/verified-brief.md): 35 claims from both briefs checked against primary sources, with corrections, a trial-design table, the legal record, integrity notes and a scale-and-power comparison of incentives.
-- `mgkg-case-table.md`: **forthcoming.** A case-by-case mg/kg table of poison-center and published toxicity reports set beside trial doses.
+- [mgkg-case-table.md](examples/mgkg-case-table.md): a case-by-case mg/kg table of poison-center and published toxicity reports set beside trial doses.
 
 ## Related repository
 
